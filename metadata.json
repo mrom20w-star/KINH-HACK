@@ -1,0 +1,6 @@
+{
+  "name": "VENOM Crash V3",
+  "description": "مؤشر التوقعات الذكي — اختر المنصة واللعبة لتشغيل سكربت التفاحة والطيارة بتصميم سايبر داكن.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
